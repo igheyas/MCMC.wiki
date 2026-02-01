@@ -25,4 +25,4 @@ The first step is to apply negative log distribution to the distribution.
 Let's see this in action:
 <img width="2080" height="1184" alt="image" src="https://github.com/user-attachments/assets/a3a5afad-5478-4ef7-a9dc-cc4ae36be316" />
 
-Time :1:01
+Time :2:23
