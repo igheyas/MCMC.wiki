@@ -25,4 +25,17 @@ The first step is to apply negative log distribution to the distribution.
 Let's see this in action:
 <img width="2080" height="1184" alt="image" src="https://github.com/user-attachments/assets/a3a5afad-5478-4ef7-a9dc-cc4ae36be316" />
 
-Time :2:23
+In this animation, we start with target distribution.
+
+Using a negative log:
+<img width="2142" height="1086" alt="image" src="https://github.com/user-attachments/assets/1a521d31-af5a-483c-af9d-41832a931102" />
+
+Next we put a ball in the some place of the surface:
+<img width="1836" height="1158" alt="image" src="https://github.com/user-attachments/assets/a899e1eb-294a-45d3-bf41-4e986fc08c1d" />
+
+If we release it and assume there is no friction, this is the path the ball would take as it moves through the system:
+<img width="1660" height="1140" alt="image" src="https://github.com/user-attachments/assets/aa9c80b1-0e26-4793-887f-55e9aac69cfc" />
+<img width="1574" height="1148" alt="image" src="https://github.com/user-attachments/assets/b2b5af54-def9-42d0-988d-e0e4b98ee80a" />
+<img width="2036" height="1118" alt="image" src="https://github.com/user-attachments/assets/bf05c9c3-f46c-4a45-875e-2b62611d5870" />
+
+Time :2:42
