@@ -55,6 +55,14 @@ In this animation, you see how both the state x and momentum m change as the bal
 <img width="1980" height="890" alt="image" src="https://github.com/user-attachments/assets/3ac93c54-1c1f-4ebe-b246-3ff79a336764" />
 
 
+<img width="1944" height="1076" alt="image" src="https://github.com/user-attachments/assets/022c6511-2b36-4b69-bfe9-bf100e30d01e" />
+<img width="1944" height="1076" alt="image" src="https://github.com/user-attachments/assets/51bb4ca5-0118-4d52-8f8f-a7a3293e74a2" />
+This may look terrifying but it only says position is changed by momentum and momentum is changed by position.
+By applying the chain rule of differentiation, the system can conserve total energy.
+<img width="1932" height="1046" alt="image" src="https://github.com/user-attachments/assets/eec8e1fe-ce4a-4ce4-b8f7-de20d29c07a3" />
+
+Let's see a simple example:
+<img width="1942" height="1066" alt="image" src="https://github.com/user-attachments/assets/212979f3-6447-4c94-b54c-003424fe9a15" />
 
 
-Time :4:01
+Time:4:44
