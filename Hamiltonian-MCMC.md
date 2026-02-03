@@ -6,6 +6,19 @@
 <img width="1320" height="566" alt="image" src="https://github.com/user-attachments/assets/afc48251-c2aa-440c-a048-fd35a15d470d" />
 <img width="1736" height="980" alt="image" src="https://github.com/user-attachments/assets/a65670b7-2b83-4c18-a576-5ef4db15643f" />
 <img width="1596" height="818" alt="image" src="https://github.com/user-attachments/assets/5b60d9a6-525e-4030-85bc-43e6d2e1cce0" />
+<img width="1204" height="766" alt="image" src="https://github.com/user-attachments/assets/18dc4950-9c35-4543-b215-52660b303fc0" />
+<img width="1022" height="856" alt="image" src="https://github.com/user-attachments/assets/04fd75fe-5dc7-4d35-a843-38fc4fcad3b8" />
+<img width="1242" height="1090" alt="image" src="https://github.com/user-attachments/assets/d1142023-5844-4d51-9eb6-3ae4a2c812fb" />
+
+<img width="1806" height="1278" alt="image" src="https://github.com/user-attachments/assets/a685f23c-16de-4b95-bcda-571d5b7dca7c" />
+
+<img width="1824" height="1194" alt="image" src="https://github.com/user-attachments/assets/a8f29d71-a0a8-4238-86bf-f072fc90981b" />
+
+<img width="1314" height="694" alt="image" src="https://github.com/user-attachments/assets/dbef9ed4-834a-4ba6-9fa5-8cc4d7ed467c" />
+<img width="1614" height="446" alt="image" src="https://github.com/user-attachments/assets/72ffabee-9c34-4022-8091-f106581124c9" />
+<img width="992" height="882" alt="image" src="https://github.com/user-attachments/assets/e39ffacb-5d1e-452f-980c-1b3e05947753" />
+<img width="1384" height="678" alt="image" src="https://github.com/user-attachments/assets/21ab1a92-5ea4-4125-8da5-423012582f35" />
+<img width="1710" height="420" alt="image" src="https://github.com/user-attachments/assets/cd4633b7-38a3-4458-a36f-0623e272a9b3" />
 
 # Source: https://mc-stan.org/docs/2_21/reference-manual/hamiltonian-monte-carlo.html
 
