@@ -1,3 +1,8 @@
+# Teacher C
+<img width="1772" height="902" alt="image" src="https://github.com/user-attachments/assets/e580b52d-b22c-4fc3-a279-c59ab11155c9" />
+<img width="1718" height="602" alt="image" src="https://github.com/user-attachments/assets/71897b7f-bb3b-4c97-bff3-ed8c7dde2663" />
+
+
 # Source: https://mc-stan.org/docs/2_21/reference-manual/hamiltonian-monte-carlo.html
 
 <img width="1880" height="980" alt="image" src="https://github.com/user-attachments/assets/15e1148e-d31a-46a3-8b30-3eb17a9d1461" />
