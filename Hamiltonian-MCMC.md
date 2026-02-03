@@ -1,4 +1,17 @@
-Source: https://www.youtube.com/watch?v=2zr7cMjltAI
+# Source: https://mc-stan.org/docs/2_21/reference-manual/hamiltonian-monte-carlo.html
+
+<img width="1880" height="980" alt="image" src="https://github.com/user-attachments/assets/15e1148e-d31a-46a3-8b30-3eb17a9d1461" />
+<img width="1862" height="758" alt="image" src="https://github.com/user-attachments/assets/d2df8948-a157-4091-aab4-0f9f6738d4aa" />
+
+<img width="1870" height="916" alt="image" src="https://github.com/user-attachments/assets/0539e78a-63fb-495e-8160-770094f6de22" />
+<img width="1804" height="964" alt="image" src="https://github.com/user-attachments/assets/6f5c5bf3-8184-46af-836a-6a1f29b9fc73" />
+<img width="1706" height="310" alt="image" src="https://github.com/user-attachments/assets/5af84bbd-b4de-4db6-816b-a075ecfe31c9" />
+<img width="1848" height="1322" alt="image" src="https://github.com/user-attachments/assets/5321ef05-6c4c-49f3-a428-9dfac02ea692" />
+<img width="1828" height="658" alt="image" src="https://github.com/user-attachments/assets/89e71502-1555-45d5-b3f9-e0f92d857ea4" />
+
+<img width="1800" height="478" alt="image" src="https://github.com/user-attachments/assets/e656eb66-ae23-4837-9db4-59a1acc9d1a2" />
+
+# Source: https://www.youtube.com/watch?v=2zr7cMjltAI
 <img width="1376" height="1026" alt="image" src="https://github.com/user-attachments/assets/b4bf7bea-e5aa-419f-83e5-23c22656dae9" />
 
 We will talk about Hamiltonian Monte Carlo also known as Hybrid Monte carlo.
