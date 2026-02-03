@@ -2,6 +2,10 @@
 <img width="1772" height="902" alt="image" src="https://github.com/user-attachments/assets/e580b52d-b22c-4fc3-a279-c59ab11155c9" />
 <img width="1718" height="602" alt="image" src="https://github.com/user-attachments/assets/71897b7f-bb3b-4c97-bff3-ed8c7dde2663" />
 
+<img width="1978" height="1064" alt="image" src="https://github.com/user-attachments/assets/c70c26f4-d90c-4f23-960a-cc71e1fbd8f8" />
+<img width="1320" height="566" alt="image" src="https://github.com/user-attachments/assets/afc48251-c2aa-440c-a048-fd35a15d470d" />
+<img width="1736" height="980" alt="image" src="https://github.com/user-attachments/assets/a65670b7-2b83-4c18-a576-5ef4db15643f" />
+<img width="1596" height="818" alt="image" src="https://github.com/user-attachments/assets/5b60d9a6-525e-4030-85bc-43e6d2e1cce0" />
 
 # Source: https://mc-stan.org/docs/2_21/reference-manual/hamiltonian-monte-carlo.html
 
