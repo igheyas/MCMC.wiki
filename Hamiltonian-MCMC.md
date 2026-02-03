@@ -37,5 +37,24 @@ If we release it and assume there is no friction, this is the path the ball woul
 <img width="1660" height="1140" alt="image" src="https://github.com/user-attachments/assets/aa9c80b1-0e26-4793-887f-55e9aac69cfc" />
 <img width="1574" height="1148" alt="image" src="https://github.com/user-attachments/assets/b2b5af54-def9-42d0-988d-e0e4b98ee80a" />
 <img width="2036" height="1118" alt="image" src="https://github.com/user-attachments/assets/bf05c9c3-f46c-4a45-875e-2b62611d5870" />
+<img width="1942" height="1078" alt="image" src="https://github.com/user-attachments/assets/b676cbdb-cf15-424c-a66e-2ebbe54e7d2d" />
 
-Time :2:42
+In an ideal frictionless surface, the total energy is equal to potential energy plus kinetic energy.
+<img width="1928" height="1080" alt="image" src="https://github.com/user-attachments/assets/c21dade0-e689-4a55-b18d-a4d0c8ca8b86" />
+
+When potential energy is high, kinetic energy must be low and vice versa. 
+
+In this animation, you see how both the state x and momentum m change as the ball is moving through the negative log f of x which is denoted here as capital P(x). P stands for potential. You can see momentum is highest when p(x) is lowest
+<img width="1954" height="1014" alt="image" src="https://github.com/user-attachments/assets/0feb5948-afb2-48f3-bb66-6ab2e51e1b83" />
+
+<img width="1910" height="1080" alt="image" src="https://github.com/user-attachments/assets/41898fcc-0a54-4827-ba75-984675feba2a" />
+<img width="1950" height="872" alt="image" src="https://github.com/user-attachments/assets/c8ee2396-5c91-4fa3-90b7-5e2c4d680db9" />
+
+<img width="1980" height="890" alt="image" src="https://github.com/user-attachments/assets/f5d39f85-548d-47cb-942d-73d37b620c30" />
+
+<img width="1980" height="890" alt="image" src="https://github.com/user-attachments/assets/3ac93c54-1c1f-4ebe-b246-3ff79a336764" />
+
+
+
+
+Time :4:01
