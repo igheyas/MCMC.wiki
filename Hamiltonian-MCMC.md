@@ -1,4 +1,6 @@
-# Teacher C
+#Source: https://bayesianbrad.github.io/posts/2019_hmc.html
+
+## Teacher C
 <img width="1772" height="902" alt="image" src="https://github.com/user-attachments/assets/e580b52d-b22c-4fc3-a279-c59ab11155c9" />
 <img width="1718" height="602" alt="image" src="https://github.com/user-attachments/assets/71897b7f-bb3b-4c97-bff3-ed8c7dde2663" />
 
